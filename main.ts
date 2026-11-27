@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const text =
-  "You read a thousand entries and nobody ever asks how your evening is going. So: I hope the room is quiet where you are, the coffee beside you still warm, and that at least one of these pages made you pause — not because it was clever, but because it felt meant. If this one did, keep it. If it didn't, let it go gently. Either way, thank you for staying awake with all of us, reading line after line long after the writers have gone to sleep.";
+  "The lamp is still on beside you. It has been on a long time, and no one has come to sit with it. So I will. I will not ask you for anything. I will only leave the light where it is. The room can stay quiet around it. The morning is still far enough away that you do not have to hurry toward it. Rest here a little. The light is warm. You have kept it burning for everyone else. Tonight, let it burn for you. Thank you for keeping it on.";
 
 // The gate: entry.txt must be UTF-8 text of 1 to 1000 characters, not only
 // white space. Fail loudly here instead of shipping an invalid entry.
